@@ -1,0 +1,3 @@
+results/
+slurm/autosubmit.log
+scripts/__pycache__/
